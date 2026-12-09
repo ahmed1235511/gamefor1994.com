@@ -1,1 +1,45 @@
-
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أحمد الحجيمي | Gaming Dashboard</title>
+<style>
+:root{--bg:#07111f;--panel:#14263c;--cyan:#42d8ef;--green:#48df9a;--muted:#a9bbcd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#17456d 0,transparent 48%),var(--bg);color:#f4f8fc;font-family:Tahoma,Arial,sans-serif}
+.topbar{height:58px;background:#0b1c31;border-bottom:2px solid #147eb7;display:flex;align-items:center;gap:16px;padding:0 22px}
+.brand{font-size:19px;font-weight:bold;white-space:nowrap}.brand span{color:var(--cyan)}
+.address{flex:1;background:#132b43;border:1px solid #285879;border-radius:5px;padding:9px 13px;color:#d6eaff;direction:ltr;text-align:left;font-size:13px;overflow:hidden}
+.search{background:#10243a;border:1px solid #285879;color:white;padding:9px 14px;border-radius:5px}
+main{max-width:1100px;margin:28px auto;padding:0 22px}.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:18px}
+.panel{background:linear-gradient(145deg,#172c45,#0d1d31);border:1px solid #245477;border-radius:9px;padding:22px;box-shadow:0 12px 28px #0005}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 10px}.sub{color:var(--muted);line-height:1.9;margin:0}
+.statusline{display:flex;align-items:center;gap:9px;color:#baf8d9;margin-top:20px;font-size:14px}.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.screen{min-height:190px;display:flex;flex-direction:column;justify-content:space-between;background:#081421;border:1px solid #255071;border-radius:7px;padding:16px}
+.screenhead{color:var(--cyan);font-size:14px;border-bottom:1px solid #23415c;padding-bottom:12px}.screenbody{color:#b4c7d9;line-height:2;font-size:14px}.screenfoot{color:#7f9bb5;font-size:12px}
+.section-title{margin:25px 0 13px;font-size:19px;color:#dff5ff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#102239;border:1px solid #234965;border-radius:8px;padding:18px;min-height:130px}.ico{font-size:25px;margin-bottom:10px}.card h3{font-size:16px;margin:0 0 8px}.card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+.notice{margin-top:18px;padding:14px 17px;border-right:3px solid var(--cyan);background:#10243a;color:#b9cce0;line-height:1.9;font-size:13px}
+.contact{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.contact a{color:#fff;background:#087fca;text-decoration:none;padding:10px 17px;border-radius:6px}
+.bottom{margin-top:25px;background:#06101d;border-top:1px solid #1b3b56;padding:13px 20px;display:flex;justify-content:center;gap:28px;color:#b9ccdc;font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.topbar{padding:0 10px}.address{font-size:11px}.brand{font-size:15px}main{padding:0 12px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand">أحمد <span>الحجيمي</span></div><div class="address">ahmed1235511.github.io/gamefor1994.com/</div><div class="search">بحث</div></header>
+<main>
+<section class="hero">
+<div class="panel"><h1>واجهة الألعاب — أحمد الحجيمي</h1><p class="sub">مرحباً بك في لوحة معلومات الألعاب. تصميم عربي واضح ومناسب للعرض على شاشة التلفزيون ومتصفح جهاز الألعاب.</p><div class="statusline"><span class="dot"></span> الواجهة التعريفية تعمل بشكل طبيعي</div></div>
+<div class="screen"><div class="screenhead">لوحة الحالة</div><div class="screenbody">مرحباً بك<br>هذه مساحة لعرض معلومات عامة وإرشادات الاستخدام.</div><div class="screenfoot">وضع العرض — لا توجد عمليات على الجهاز</div></div>
+</section>
+<h2 class="section-title">الأقسام الرئيسية</h2>
+<section class="grid">
+<article class="card"><div class="ico">🎮</div><h3>معلومات الألعاب</h3><p>مساحة تعريفية لأجهزة الألعاب والملحقات.</p></article>
+<article class="card"><div class="ico">🖥️</div><h3>معلومات الجهاز</h3><p>عرض معلومات عامة وإرشادات الاستخدام.</p></article>
+<article class="card"><div class="ico">📘</div><h3>دليل المستخدم</h3><p>نصائح عامة للمساعدة في استخدام الواجهة.</p></article>
+</section>
+<div class="notice">تنبيه: هذه صفحة عرض ومعلومات فقط. لا تتضمن أدوات استغلال أو جيلبريك أو أوامر لتغيير نظام الجهاز.</div>
+<section class="panel contact"><div><strong>أحمد الحجيمي</strong><br><span class="sub">للتواصل: 07728721605</span></div><a href="https://wa.me/9647728721605" target="_blank" rel="noopener">تواصل عبر واتساب</a></section>
+</main>
+<footer class="bottom"><span>الرئيسية</span><span>معلومات الجهاز</span><span>الدليل</span><span>© 2026 أحمد الحجيمي</span></footer>
+</body></html>
